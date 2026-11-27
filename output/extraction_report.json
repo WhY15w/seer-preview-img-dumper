@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-20T15:52:31.125Z",
+  "timestamp": "2026-11-27T13:26:17.055Z",
   "totalImages": 2,
-  "totalOriginalSize": 2057443,
-  "totalCompressedSize": 1143883,
-  "averageCompressionRatio": "28.5",
+  "totalOriginalSize": 2096505,
+  "totalCompressedSize": 1173467,
+  "averageCompressionRatio": "28.3",
   "files": [
     {
       "fileName": "image_152.jpg",
@@ -17,9 +17,9 @@
       "fileName": "image_199.png",
       "filePath": "output/image_199.png",
       "characterId": 199,
-      "originalSize": 1981475,
-      "compressedSize": 1076447,
-      "compressionRatio": "45.7"
+      "originalSize": 2020537,
+      "compressedSize": 1106031,
+      "compressionRatio": "45.3"
     }
   ]
 }
