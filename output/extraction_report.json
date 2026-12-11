@@ -1,25 +1,17 @@
 {
-  "timestamp": "2026-12-04T15:36:46.886Z",
-  "totalImages": 2,
-  "totalOriginalSize": 2144718,
-  "totalCompressedSize": 1216276,
-  "averageCompressionRatio": "27.9",
+  "timestamp": "2026-12-11T20:23:58.771Z",
+  "totalImages": 1,
+  "totalOriginalSize": 281973,
+  "totalCompressedSize": 162519,
+  "averageCompressionRatio": "42.4",
   "files": [
     {
-      "fileName": "image_152.jpg",
-      "filePath": "output/image_152.jpg",
-      "characterId": 152,
-      "originalSize": 75968,
-      "compressedSize": 67436,
-      "compressionRatio": "11.2"
-    },
-    {
-      "fileName": "image_199.png",
-      "filePath": "output/image_199.png",
+      "fileName": "image_199.jpg",
+      "filePath": "output/image_199.jpg",
       "characterId": 199,
-      "originalSize": 2068750,
-      "compressedSize": 1148840,
-      "compressionRatio": "44.5"
+      "originalSize": 281973,
+      "compressedSize": 162519,
+      "compressionRatio": "42.4"
     }
   ]
 }
